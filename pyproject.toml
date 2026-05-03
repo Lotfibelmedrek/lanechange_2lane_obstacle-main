@@ -1,0 +1,17 @@
+[project]
+name = "lanechange-2lane-obstacle"
+version = "0.1.0"
+description = "Lane change simulation with obstacles using SUMO"
+requires-python = ">=3.8"
+dependencies = [
+    "gymnasium>=1.1.1",
+    "matplotlib>=3.7.5",
+    "numpy>=1.24.4",
+    "toml>=0.10.2",
+    "torch>=2.5.1",
+    "tqdm>=4.67.1",
+    "traci",
+]
+
+[tool.uv]
+managed = true

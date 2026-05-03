@@ -1,0 +1,10 @@
+[run_info]
+date = "2025-12-26T15:23:24.624790"
+model_type = "dqn"
+episodes = 50
+
+[results]
+average_reward = -124.02005486334676
+max_reward = -101.3263539461097
+min_reward = -159.2601079062415
+final_reward = -108.48107316336899
